@@ -30,7 +30,7 @@ function aumentaTamanho() {
     geraSenha();
 }
 
-for (i = 0; i < checkbox.length; i++) {
+for (let i = 0; i < checkbox.length; i++) {
     checkbox[i].onclick = geraSenha;
 }
 
@@ -54,7 +54,7 @@ function geraSenha() {
     for (let i = 0; i < tamanhoSenha; i++) {
         let numeroAleatorio = Math.random() * alfabeto.length;
         numeroAleatorio = Math.floor(numeroAleatorio);
-        senha = senha + alfabeto[numeroAleatorio];
+        senha = senha + alfabeto[numeroAleatorio];33
     }
     campoSenha.value = senha;
     classificaSenha(alfabeto.length);
